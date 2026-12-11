@@ -1,1 +1,20 @@
-# splunk-detection-rules
+# Splunk Detection Rules
+
+Splunk detection rules built and documented in a lab.
+Each rule has a rule card, SPL query, explanation, sample output
+and analyst next steps. All data is made up.
+
+## Detections
+
+| Detection | MITRE ATT&CK | Severity |
+|---|---|---|
+| [Password Spraying from One IP](rules/password-spraying.md) | T1110.003 | Medium |
+
+## Repository layout
+
+- `rules/` one file per detection
+
+## Disclaimer
+
+All names, IP addresses and data in this repository are made-up
+examples. This repository contains no data from any employer or client.
