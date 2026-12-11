@@ -14,6 +14,7 @@ and analyst next steps. All data is made up.
 ## Repository layout
 
 - `rules/` one file per detection
+- `lookups/` sample lookup files used by the detections
 
 ## Disclaimer
 
