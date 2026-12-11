@@ -9,7 +9,6 @@ and analyst next steps. All data is made up.
 | Detection | MITRE ATT&CK | Severity |
 |---|---|---|
 | [Password Spraying from One IP](rules/password-spraying.md) | T1110.003 | Medium |
-
 | [Scanner User Agent Against Web Endpoints](rules/scanner-user-agent-detection.md) | T1595.002 | Medium |
 
 ## Repository layout
